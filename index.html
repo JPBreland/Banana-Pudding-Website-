@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banana Pudding | A Southern Classic &amp; Family Tradition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar (Pure CSS Checkbox Toggle for Mobile) -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg class="mini-banana-svg" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9" fill="#FFFDF7" stroke="#C88A3B" stroke-width="2" />
+            <circle cx="12" cy="12" r="5.5" fill="#F6D365" opacity="0.5" />
+            <circle cx="10.5" cy="10.5" r="0.8" fill="#5C432D" />
+            <circle cx="13.8" cy="11.2" r="0.8" fill="#5C432D" />
+            <circle cx="11.8" cy="13.8" r="0.8" fill="#5C432D" />
+          </svg>
+        </span>
+        <span class="brand-name">Banana Pudding</span>
+      </a>
+
+      <!-- Hidden Checkbox for Mobile Navigation -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle Menu">
+        <svg class="hamburger-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </label>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#anatomy">The Secret</a>
+        <a href="#history">Cultural Roots</a>
+        <a href="#two-ways">Quick vs. Homemade</a>
+        <a href="#remix">Cookie &amp; Texture Remix</a>
+        <a href="#tradition">Family &amp; Gatherings</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section id="top" class="hero-section">
+    <div class="container hero-grid">
+      <!-- Left Hero Copy -->
+      <div class="hero-copy">
+        <div class="hero-pill">
+          <span>Southern Comfort</span>
+          <span class="dot">&bull;</span>
+          <span>Easy to Make</span>
+          <span class="dot">&bull;</span>
+          <span>Made to Share</span>
+        </div>
+
+        <h1 class="hero-title">Creamy Custard, Ripe Bananas &amp; Golden Wafers.</h1>
+
+        <p class="hero-subtitle">
+          Whether it is a spontaneous late-night craving, a backyard cookout, or a family recipe passed down from mom and sister, banana pudding turns simple pantry ingredients into pure comfort.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#anatomy" class="btn btn-primary">Explore the Classic Layers</a>
+          <a href="#remix" class="btn btn-secondary">Customize Cookies &amp; Crunch</a>
+        </div>
+      </div>
+
+      <!-- Right Hero Illustration: Layered Trifle Cup SVG -->
+      <div class="hero-visual">
+        <div class="trifle-card">
+          <span class="trifle-badge">Chilled to Perfection</span>
+
+          <svg viewBox="0 0 320 300" class="trifle-svg" role="img" aria-label="Illustration of a layered glass bowl of banana pudding with whipped cream, vanilla wafers, speckled ripe bananas, and golden custard">
+            <defs>
+              <linearGradient id="custardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#FCE38A" />
+                <stop offset="100%" stop-color="#E8B949" />
+              </linearGradient>
+              <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45" />
+                <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.35" />
+              </linearGradient>
+              <clipPath id="bowlClip">
+                <path d="M55,105 L265,105 L245,220 C240,242 215,252 160,252 C105,252 80,242 75,220 Z" />
+              </clipPath>
+            </defs>
+
+            <!-- Soft Table Shadow -->
+            <ellipse cx="160" cy="276" rx="95" ry="12" fill="#E8B949" opacity="0.25" />
+
+            <!-- Pedestal Base -->
+            <path d="M135,250 L185,250 L195,270 L125,270 Z" fill="#EFE6D5" stroke="#C88A3B" stroke-width="2" />
+            <ellipse cx="160" cy="272" rx="45" ry="7" fill="#FAF3E3" stroke="#C88A3B" stroke-width="2" />
+
+            <!-- Whipped Cream Cloud Top -->
+            <path d="M62,108 C55,85 82,72 105,78 C115,58 148,54 162,70 C178,52 212,58 220,78 C242,74 265,86 258,108 Z" fill="#FFFFFF" stroke="#E6D7BE" stroke-width="2.5" />
+            <path d="M115,82 C135,72 165,74 185,84" fill="none" stroke="#F3E8D2" stroke-width="3" stroke-linecap="round" />
+
+            <!-- Top Garnish: Golden Vanilla Wafer & Ripe Banana Slice -->
+            <g transform="translate(178, 42) rotate(16)">
+              <ellipse cx="26" cy="26" rx="26" ry="22" fill="#C88A3B" stroke="#8C5819" stroke-width="2" />
+              <ellipse cx="26" cy="24" rx="20" ry="16" fill="#D99B4E" />
+              <circle cx="19" cy="21" r="1.2" fill="#8C5819" opacity="0.5" />
+              <circle cx="31" cy="20" r="1.2" fill="#8C5819" opacity="0.5" />
+              <circle cx="25" cy="28" r="1.2" fill="#8C5819" opacity="0.5" />
+            </g>
+
+            <g transform="translate(96, 52) rotate(-14)">
+              <ellipse cx="22" cy="22" rx="22" ry="18" fill="#FFFDF7" stroke="#D9A738" stroke-width="2.5" />
+              <ellipse cx="22" cy="22" rx="14" ry="11" fill="#F6D365" opacity="0.45" />
+              <circle cx="19" cy="20" r="1.2" fill="#5C432D" />
+              <circle cx="25" cy="21" r="1.2" fill="#5C432D" />
+              <circle cx="22" cy="25" r="1.2" fill="#5C432D" />
+            </g>
+
+            <!-- Layered Bowl Contents -->
+            <g clip-path="url(#bowlClip)">
+              <!-- Base Custard Fill -->
+              <rect x="50" y="105" width="220" height="150" fill="url(#custardGrad)" />
+
+              <!-- Middle Whipped Cream Ribbon -->
+              <path d="M50,162 Q105,152 160,162 T270,162 L270,184 Q215,194 160,184 T50,184 Z" fill="#FFFDF7" opacity="0.92" />
+
+              <!-- Upper Row of Vanilla Wafers -->
+              <ellipse cx="92" cy="134" rx="22" ry="11" fill="#C88A3B" stroke="#8C5819" stroke-width="1.5" />
+              <ellipse cx="140" cy="136" rx="22" ry="11" fill="#C88A3B" stroke="#8C5819" stroke-width="1.5" />
+              <ellipse cx="188" cy="135" rx="22" ry="11" fill="#C88A3B" stroke="#8C5819" stroke-width="1.5" />
+              <ellipse cx="232" cy="133" rx="20" ry="10" fill="#C88A3B" stroke="#8C5819" stroke-width="1.5" />
+
+              <!-- Ripe Speckled Banana Slices Row -->
+              <g>
+                <ellipse cx="86" cy="206" rx="20" ry="12" fill="#FFFDF7" stroke="#D9A738" stroke-width="1.5" />
+                <circle cx="84" cy="205" r="1" fill="#5C432D" /><circle cx="89" cy="207" r="1" fill="#5C432D" />
+
+                <ellipse cx="135" cy="208" rx="21" ry="12" fill="#FFFDF7" stroke="#D9A738" stroke-width="1.5" />
+                <circle cx="132" cy="207" r="1" fill="#5C432D" /><circle cx="138" cy="209" r="1" fill="#5C432D" />
+
+                <ellipse cx="185" cy="208" rx="21" ry="12" fill="#FFFDF7" stroke="#D9A738" stroke-width="1.5" />
+                <circle cx="182" cy="206" r="1" fill="#5C432D" /><circle cx="188" cy="209" r="1" fill="#5C432D" />
+
+                <ellipse cx="232" cy="205" rx="19" ry="11" fill="#FFFDF7" stroke="#D9A738" stroke-width="1.5" />
+                <circle cx="230" cy="204" r="1" fill="#5C432D" /><circle cx="235" cy="206" r="1" fill="#5C432D" />
+              </g>
+
+              <!-- Bottom Wafer Layer -->
+              <ellipse cx="110" cy="236" rx="22" ry="10" fill="#B5782C" />
+              <ellipse cx="160" cy="238" rx="24" ry="10" fill="#B5782C" />
+              <ellipse cx="210" cy="236" rx="22" ry="10" fill="#B5782C" />
+
+              <!-- Glass Shine Overlay -->
+              <rect x="50" y="105" width="220" height="150" fill="url(#glassGrad)" />
+            </g>
+
+            <!-- Glass Bowl Rim & Outline -->
+            <path d="M55,105 L265,105 L245,220 C240,242 215,252 160,252 C105,252 80,242 75,220 Z" fill="none" stroke="#C88A3B" stroke-width="2.5" />
+            <line x1="50" y1="105" x2="270" y2="105" stroke="#C88A3B" stroke-width="3" stroke-linecap="round" />
+          </svg>
+
+          <p class="trifle-caption">
+            Layered custard, vanilla wafers, speckled ripe bananas &amp; whipped cream
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. What Makes It Special (Anatomy & The Ripe Banana Secret) -->
+  <section id="anatomy" class="section section-vanilla">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Gold-Standard Formula</span>
+        <h2 class="section-title">What Makes Banana Pudding Special</h2>
+        <p class="section-intro">
+          At its heart, banana pudding is creamy custard layered with wafers, sliced bananas, and whipped cream, then refrigerated for a few hours so every layer melds together.
+        </p>
+      </div>
+
+      <!-- 4 Core Components Grid -->
+      <div class="grid-four">
+        <article class="feature-card">
+          <div class="icon-box" aria-hidden="true">🍮</div>
+          <h3 class="card-title">Creamy Custard</h3>
+          <p class="card-text">
+            Rich, velvety vanilla or banana custard binds the layers together and infuses every spoonful with smooth sweetness.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box" aria-hidden="true">🍪</div>
+          <h3 class="card-title">Classic Wafers</h3>
+          <p class="card-text">
+            The beloved box of vanilla wafers absorbs moisture as it chills, softening into tender, cake-like rounds—or staying crisp depending on timing.
+          </p>
+        </article>
+
+        <article class="feature-card feature-card-highlight">
+          <span class="corner-pill">The Secret</span>
+          <div class="icon-box icon-box-gold" aria-hidden="true">🍌</div>
+          <h3 class="card-title">More Ripe Bananas</h3>
+          <p class="card-text card-text-dark">
+            Using riper, speckled bananas is essential: as bananas ripen, starches turn into natural sugars, adding deeper sweetness and the proper soft texture.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box" aria-hidden="true">☁️</div>
+          <h3 class="card-title">Whipped Cream</h3>
+          <p class="card-text">
+            Layered over the top and folded into the mix, light whipped cream balances the dense custard and cookies with an airy finish.
+          </p>
+        </article>
+      </div>
+
+      <!-- Callout Banner: The Classic Favorite -->
+      <div class="benchmark-banner">
+        <div class="benchmark-copy">
+          <span class="benchmark-eyebrow">The Classic Benchmark</span>
+          <h3 class="benchmark-title">Classic Wafers, Custard, Ripe Bananas &amp; Whipped Cream</h3>
+          <p class="benchmark-text">
+            While there are endless ways to remix banana pudding, the timeless favorite remains undefeated: classic vanilla wafers layered with rich custard, sweet ripe bananas, and a generous cloud of whipped cream chilled for a few hours.
+          </p>
+        </div>
+        <div class="benchmark-stat">
+          <div class="stat-number">2–4 Hours</div>
+          <div class="stat-label">Ideal fridge chill time</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Cultural Roots & History -->
+  <section id="history" class="section section-cream">
+    <div class="container history-grid">
+      <div class="history-intro">
+        <span class="eyebrow">Culinary Heritage</span>
+        <h2 class="section-title">From 1800s English Trifle to a Southern Soul-Food Staple</h2>
+        <p class="section-intro">
+          Banana pudding’s story is a testament to culinary adaptation, resourcefulness, and cultural creativity in the American South.
+        </p>
+      </div>
+
+      <div class="timeline-stack">
+        <article class="timeline-card">
+          <div class="timeline-badge badge-custard">1800s</div>
+          <div class="timeline-content">
+            <h3 class="card-title">An American Take on the English Trifle</h3>
+            <p class="card-text">
+              Banana pudding first emerged in the 1800s as a Southern adaptation of the traditional English trifle—originally built around labor-intensive sponge cake, imported bananas, and poured custard before becoming a culturally cultivated staple across the South.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-card">
+          <div class="timeline-badge badge-wafer">20th C.</div>
+          <div class="timeline-content">
+            <h3 class="card-title">Reimagined by Black American Cooks</h3>
+            <p class="card-text">
+              Black Americans took that older sponge-cake version and made it their own—swapping in affordable, pantry-like ingredients such as boxed vanilla wafers and pairing them with creamy, whipped custard to create the iconic banana pudding loved today.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Two Ways to Make It: Quick vs. Homemade -->
+  <section id="two-ways" class="section section-vanilla">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Choose Your Kitchen Style</span>
+        <h2 class="section-title">Two Ways to Make Banana Pudding</h2>
+        <p class="section-intro">
+          Whether you want dessert ready in minutes or prefer cooking custard from scratch on the stove, both paths lead to a crowd-pleasing bowl.
+        </p>
+      </div>
+
+      <div class="grid-two">
+        <!-- Quick Version Card -->
+        <article class="method-card">
+          <div class="method-body">
+            <div class="method-meta">
+              <span class="pill-gold">15-Minute Prep</span>
+              <span class="meta-note">Great for Beginners &amp; Cravings</span>
+            </div>
+
+            <h3 class="method-title">The Quick Version</h3>
+            <p class="card-text">
+              Made using <strong>instant banana pudding mix</strong> folded together with whipped cream, layered right over ripe bananas and vanilla wafers. Zero stove time required.
+            </p>
+
+            <div class="pantry-box">
+              <div class="pantry-heading">Core Pantry Lineup</div>
+              <ul class="check-list">
+                <li><span class="check-mark">&#10003;</span> Instant banana pudding mix + cold milk</li>
+                <li><span class="check-mark">&#10003;</span> Whipped cream (folded in &amp; layered on top)</li>
+                <li><span class="check-mark">&#10003;</span> Box of vanilla wafers &amp; ripe speckled bananas</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="method-footer">
+            Best for: Spontaneous dessert making and easy first-time batches.
+          </div>
+        </article>
+
+        <!-- Homemade Version Card -->
+        <article class="method-card">
+          <div class="method-body">
+            <div class="method-meta">
+              <span class="pill-dark">From Scratch</span>
+              <span class="meta-note">Rich Stovetop Custard</span>
+            </div>
+
+            <h3 class="method-title">The Homemade Version</h3>
+            <p class="card-text">
+              Cook your own warm, velvety custard on the stovetop using classic baking staples—then let it cool and layer with wafers, bananas, and whipped cream.
+            </p>
+
+            <div class="pantry-box">
+              <div class="pantry-heading">Scratch Custard Ingredients</div>
+              <div class="tag-cloud">
+                <span class="ingredient-tag">Flour</span>
+                <span class="ingredient-tag">Eggs</span>
+                <span class="ingredient-tag">Sugar</span>
+                <span class="ingredient-tag">Butter</span>
+                <span class="ingredient-tag">Vanilla</span>
+                <span class="ingredient-tag">Milk</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="method-footer">
+            Best for: Sunday dinners, holidays, and deep, nostalgic vanilla flavor.
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Interactive Cookie & Texture Remix Guide (100% Pure CSS Radio Inputs) -->
+  <section id="remix" class="section section-cream">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Make It Your Own</span>
+        <h2 class="section-title">Cookie &amp; Texture Remix Studio</h2>
+        <p class="section-intro">
+          Most people reach for the classic box of vanilla wafers, but you can swap in different cookies and control the chill time to make it soft, cake-like, or crunchy.
+        </p>
+      </div>
+
+      <!-- Pure CSS Cookie Selector Studio -->
+      <div class="studio-box cookie-studio">
+        <div class="studio-step-label">1. Pick a Cookie Base to Explore</div>
+
+        <input type="radio" name="cookie-choice" id="cookie-nilla" class="sr-radio" checked />
+        <input type="radio" name="cookie-choice" id="cookie-chessmen" class="sr-radio" />
+        <input type="radio" name="cookie-choice" id="cookie-biscoff" class="sr-radio" />
+        <input type="radio" name="cookie-choice" id="cookie-graham" class="sr-radio" />
+        <input type="radio" name="cookie-choice" id="cookie-chocolate" class="sr-radio" />
+
+        <div class="cookie-tab-row" role="tablist" aria-label="Cookie variations">
+          <label for="cookie-nilla" class="cookie-tab-label tab-nilla">Classic Vanilla Wafers</label>
+          <label for="cookie-chessmen" class="cookie-tab-label tab-chessmen">Butter Shortbread (Chessmen)</label>
+          <label for="cookie-biscoff" class="cookie-tab-label tab-biscoff">Spiced Biscoff</label>
+          <label for="cookie-graham" class="cookie-tab-label tab-graham">Graham Crackers</label>
+          <label for="cookie-chocolate" class="cookie-tab-label tab-chocolate">Chocolate Wafers</label>
+        </div>
+
+        <!-- Panel 1: Classic Vanilla Wafers -->
+        <div class="cookie-panel panel-nilla">
+          <div class="panel-main">
+            <div class="panel-header">
+              <h3 class="panel-title">Classic Vanilla Wafers</h3>
+              <span class="pill-gold">The Gold Standard</span>
+            </div>
+            <p class="card-text">
+              Thin, crisp, and lightly sweet, traditional vanilla wafers absorb the custard evenly as they chill, transforming into tender, cake-like layers that define classic Southern banana pudding.
+            </p>
+          </div>
+          <div class="panel-meta">
+            <div class="pantry-heading">Flavor &amp; Bite Profile</div>
+            <p class="meta-line"><strong>Texture:</strong> Soft &amp; cake-like after chilling</p>
+            <p class="meta-line"><strong>Vibe:</strong> Nostalgic, balanced &amp; timeless</p>
+          </div>
+        </div>
+
+        <!-- Panel 2: Butter Shortbread (Chessmen) -->
+        <div class="cookie-panel panel-chessmen">
+          <div class="panel-main">
+            <div class="panel-header">
+              <h3 class="panel-title">Butter Shortbread (Chessmen)</h3>
+              <span class="pill-gold">Bakery Favorite</span>
+            </div>
+            <p class="card-text">
+              Rich, buttery shortbread cookies hold their structure longer in the fridge, giving every spoonful a dense, melt-in-your-mouth pastry richness.
+            </p>
+          </div>
+          <div class="panel-meta">
+            <div class="pantry-heading">Flavor &amp; Bite Profile</div>
+            <p class="meta-line"><strong>Texture:</strong> Tender with a subtle buttery bite</p>
+            <p class="meta-line"><strong>Vibe:</strong> Decadent &amp; rich</p>
+          </div>
+        </div>
+
+        <!-- Panel 3: Spiced Biscoff -->
+        <div class="cookie-panel panel-biscoff">
+          <div class="panel-main">
+            <div class="panel-header">
+              <h3 class="panel-title">Spiced Biscoff Cookies</h3>
+              <span class="pill-gold">Warm Caramel Twist</span>
+            </div>
+            <p class="card-text">
+              Caramelized sugar and warm cinnamon spice notes pair naturally with ripe bananas, adding cozy depth without changing the base custard.
+            </p>
+          </div>
+          <div class="panel-meta">
+            <div class="pantry-heading">Flavor &amp; Bite Profile</div>
+            <p class="meta-line"><strong>Texture:</strong> Crisp edges with spiced warmth</p>
+            <p class="meta-line"><strong>Vibe:</strong> Cozy, aromatic &amp; modern</p>
+          </div>
+        </div>
+
+        <!-- Panel 4: Graham Crackers -->
+        <div class="cookie-panel panel-graham">
+          <div class="panel-main">
+            <div class="panel-header">
+              <h3 class="panel-title">Graham Crackers</h3>
+              <span class="pill-gold">Honey Crunch</span>
+            </div>
+            <p class="card-text">
+              Layered in sheets or broken pieces, honey graham crackers create easy, rustic layers that soften quickly into a comforting icebox-cake texture.
+            </p>
+          </div>
+          <div class="panel-meta">
+            <div class="pantry-heading">Flavor &amp; Bite Profile</div>
+            <p class="meta-line"><strong>Texture:</strong> Light, honeyed &amp; tender</p>
+            <p class="meta-line"><strong>Vibe:</strong> Easygoing &amp; pantry-friendly</p>
+          </div>
+        </div>
+
+        <!-- Panel 5: Chocolate Wafers -->
+        <div class="cookie-panel panel-chocolate">
+          <div class="panel-main">
+            <div class="panel-header">
+              <h3 class="panel-title">Chocolate Wafers</h3>
+              <span class="pill-gold">Chocolate-Banana Remix</span>
+            </div>
+            <p class="card-text">
+              Crisp cocoa wafers turn classic banana pudding into a chocolate-covered banana dessert while keeping the creamy vanilla custard front and center.
+            </p>
+          </div>
+          <div class="panel-meta">
+            <div class="pantry-heading">Flavor &amp; Bite Profile</div>
+            <p class="meta-line"><strong>Texture:</strong> Delicate snap to soft cocoa layer</p>
+            <p class="meta-line"><strong>Vibe:</strong> Playful &amp; indulgent</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pure CSS Chill Time / Texture Selector -->
+      <div class="studio-box chill-studio">
+        <div class="studio-step-label">2. Control Your Soft vs. Crunchy Texture</div>
+
+        <input type="radio" name="chill-choice" id="chill-crunchy" class="sr-radio" />
+        <input type="radio" name="chill-choice" id="chill-balanced" class="sr-radio" checked />
+        <input type="radio" name="chill-choice" id="chill-soft" class="sr-radio" />
+
+        <div class="grid-three">
+          <label for="chill-crunchy" class="chill-option option-crunchy">
+            <span class="chill-time">30–60 Minutes + Top Garnish</span>
+            <h4 class="chill-title">Extra Crunchy</h4>
+            <p class="chill-desc">
+              Serve shortly after assembling and crumble extra wafers right on top before serving for maximum snap and contrast.
+            </p>
+          </label>
+
+          <label for="chill-balanced" class="chill-option option-balanced">
+            <span class="chill-time">2–4 Hours Chilled (Recommended)</span>
+            <h4 class="chill-title">Soft Edges, Tender Center</h4>
+            <p class="chill-desc">
+              The sweet spot: cookies soften into velvety layers while holding just enough structure to distinguish every layer.
+            </p>
+          </label>
+
+          <label for="chill-soft" class="chill-option option-soft">
+            <span class="chill-time">Overnight in the Fridge</span>
+            <h4 class="chill-title">Ultra-Soft &amp; Cake-Like</h4>
+            <p class="chill-desc">
+              The wafers completely absorb the vanilla custard and ripe banana sweetness, melding into one rich, spoonable trifle.
+            </p>
+          </label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Moments & Family Tradition -->
+  <section id="tradition" class="section section-vanilla">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">More Than a Dessert</span>
+        <h2 class="section-title">Spontaneous Nights, Cookouts &amp; Family Tradition</h2>
+        <p class="section-intro">
+          Part of what makes banana pudding unforgettable is how effortlessly it fits into both everyday cravings and big family celebrations.
+        </p>
+      </div>
+
+      <div class="grid-three">
+        <article class="feature-card">
+          <div class="icon-box" aria-hidden="true">🌙</div>
+          <h3 class="card-title">Spontaneous Dessert Making</h3>
+          <p class="card-text">
+            Because it is so easy to make with simple ingredients already in the kitchen, banana pudding is the ultimate spur-of-the-moment dessert when a sweet craving hits.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box" aria-hidden="true">🔥</div>
+          <h3 class="card-title">Cookouts &amp; Special Occasions</h3>
+          <p class="card-text">
+            Since it gets better after chilling for a few hours, a big dish of banana pudding is a natural centerpiece at backyard cookouts, family dinners, and special gatherings.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box" aria-hidden="true">💛</div>
+          <h3 class="card-title">Passed Down in the Family</h3>
+          <p class="card-text">
+            Growing up watching mom and sister layer the wafers, ripe bananas, and whipped cream inspires carrying the tradition forward—making your own batch when the time is right.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <div class="footer-brand">Banana Pudding</div>
+        <p class="footer-tagline">
+          Simple ingredients, ripe bananas, creamy custard, and good company.
+        </p>
+      </div>
+      <a href="#top" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+</body>
+</html>
